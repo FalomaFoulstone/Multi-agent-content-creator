@@ -1,0 +1,36 @@
+# Multi-Agent UI Project - Useful Commands
+
+# ---------------------------------------------------------
+# 1. VIRTUAL ENVIRONMENT SETUP & ACTIVATION (WINDOWS)
+# ---------------------------------------------------------
+
+# Create the virtual environment (run this only once)
+python -m venv venv
+
+# Activate the virtual environment (run this every time you open a new terminal)
+.\venv\Scripts\activate
+
+# If activation fails due to Windows execution policy, run these instead:
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+.\venv\Scripts\activate
+
+# ---------------------------------------------------------
+# 2. INSTALL DEPENDENCIES
+# ---------------------------------------------------------
+
+# Install required Python packages (run only once, or if you add new libraries)
+pip install crewai streamlit langchain-openai
+
+# ---------------------------------------------------------
+# 3. OLLAMA (LOCAL AI) COMMANDS
+# ---------------------------------------------------------
+
+# Download the Llama 3.2 model (run once)
+ollama pull llama3.2
+
+# ---------------------------------------------------------
+# 4. RUN THE APPLICATION
+# ---------------------------------------------------------
+
+# Start the Streamlit UI (make sure your venv is active first!)
+streamlit run app.py
